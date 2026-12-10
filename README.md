@@ -1,50 +1,55 @@
 # 👨‍💼 Employee Management System
 
-A Full Stack Employee Management System developed using **Java**, **Spring Boot**, **Spring Security**, **Spring Data JPA**, **Thymeleaf**, **MySQL**, **HTML**, **CSS**, and **JavaScript**. The application provides secure authentication and complete employee management with CRUD functionality through a responsive web interface.
-
----
+A Full Stack Employee Management System developed using Java, Spring Boot, Spring Security, Spring Data JPA, Thymeleaf, MySQL, HTML, CSS, and JavaScript. The application provides secure authentication and complete employee management with CRUD functionality through a responsive web interface.
 
 ## 🚀 Features
 
-- 🔐 Secure Login & Authentication using Spring Security
-- 👨‍💼 Employee CRUD Operations (Create, Read, Update, Delete)
+- 🔐 Secure login and authentication using Spring Security
+- 🔒 Role-based access control (Admin: add, edit and delete employees | User: view only)
+- 👨‍💼 Employee CRUD operations (Create, Read, Update, Delete)
 - 🔍 Search employees by name or department
 - 📊 Dashboard with employee statistics
 - 🏢 Department-wise employee management
-- 📱 Responsive UI using Thymeleaf, HTML, CSS & JavaScript
-- 🗄️ MySQL Database Integration
-- ✅ Form Validation
-- 🔒 Role-Based Access Control
-- ⚡ Fast and user-friendly interface
-
----
+- 📱 Responsive UI using Thymeleaf, HTML, CSS and JavaScript
+- 🗄️ MySQL database integration with Spring Data JPA
+- ✅ Form validation
 
 ## 🛠️ Tech Stack
 
-### Backend
+**Backend**
 - Java 21
 - Spring Boot
 - Spring Security
 - Spring Data JPA
 - Maven
 
-### Frontend
+**Frontend**
 - Thymeleaf
 - HTML5
 - CSS3
 - JavaScript
 
-### Database
+**Database**
 - MySQL
 
-### Tools
+**Tools**
 - VS Code
-- Git
-- GitHub
+- Git and GitHub
 - Postman
 
----
+## 📸 Screenshots
 
+### Login Page
+screenshots/Employee_list.png
+
+### Dashboard
+screenshots/Dashboard.png
+
+### Employee List
+screenshots/Analisis_report.png
+
+### Add Employee
+screenshots/Add_employee.png
 ## 📂 Project Structure
 
 ```
@@ -52,36 +57,43 @@ Employee-Management-System
 │
 ├── src
 │   ├── main
-│   │   ├── java
-│   │   ├── resources
-│   │   └── templates
+│   │   ├── java/com/empmanagement
+│   │   │   ├── controller    → handles web requests
+│   │   │   ├── service       → business logic
+│   │   │   ├── repository    → database access (JPA)
+│   │   │   ├── model         → entity classes
+│   │   │   └── config        → security configuration
+│   │   └── resources
+│   │       ├── templates     → Thymeleaf pages
+│   │       ├── static        → CSS, JS
+│   │       └── application.properties
 │
+├── screenshots
 ├── pom.xml
 ├── README.md
 └── .gitignore
 ```
 
----
-
 ## ⚙️ Installation
 
-### Clone Repository
+**Prerequisites:** Java 21, Maven, MySQL
 
-```bash
-git clone https://github.com/YOUR_USERNAME/Employee-Management-System.git
+**1. Clone the repository**
+
 ```
-
-### Open Project
-
-```bash
+git clone https://github.com/adiid2395-ctrl/Employee-Management-System.git
 cd Employee-Management-System
 ```
 
-### Configure MySQL
+**2. Create the database in MySQL**
 
-Update your **application.properties**
+```
+CREATE DATABASE employee_db;
+```
 
-```properties
+**3. Configure `application.properties`**
+
+```
 spring.datasource.url=jdbc:mysql://localhost:3306/employee_db
 spring.datasource.username=root
 spring.datasource.password=your_password
@@ -89,39 +101,19 @@ spring.datasource.password=your_password
 spring.jpa.hibernate.ddl-auto=update
 ```
 
-### Run Project
+**4. Run the project**
 
-```bash
+```
 mvn spring-boot:run
 ```
 
-Application will start at:
+**5. Open in browser**
 
 ```
 http://localhost:8080
 ```
 
----
-
-## 📸 Screenshots
-
-### Login Page
-
-_Add Screenshot_
-
-### Dashboard
-
-_Add Screenshot_
-
-### Employee List
-
-_Add Screenshot_
-
-### Add Employee
-
-_Add Screenshot_
-
----
+**Demo login:** `admin` / `admin`
 
 ## 📌 Main Modules
 
@@ -130,40 +122,22 @@ _Add Screenshot_
 - Employee Management
 - Department Management
 - Search Employees
-- Update Employee
-- Delete Employee
+- Update and Delete Employee
 - Profile Management
-
----
 
 ## 🔮 Future Enhancements
 
-- Employee Attendance
-- Payroll Management
-- Leave Management
-- Email Notifications
-- Report Generation
-- Excel/PDF Export
-- REST API Integration
+- REST API integration with JWT authentication
+- Unit testing with JUnit and Mockito
+- Docker support and cloud deployment
+- Employee attendance and leave management
+- Payroll management
+- Email notifications
 
----
+## 👨‍💻 Author
 
-## 👨‍💻 Developed By
-
-**Aditya Dwivedi**
-
+**Aditya Kumar Dwivedi**
 Java Full Stack Developer
 
----
-
-## 📧 Contact
-
-**Email:** your-email@example.com
-
-**GitHub:** https://github.com/adiid2395-ctrl
-
-**LinkedIn:** Add your LinkedIn Profile
-
----
-
-## ⭐ If you like this project, don't forget to Star the repository.
+- 📧 Email: adiid2395@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/aditya-kumar-dwivedi
